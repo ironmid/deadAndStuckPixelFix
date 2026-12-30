@@ -6,7 +6,7 @@
 
 ## 🌐 Canlı Demo
 
-🔗 **[Hemen Dene](https://ironbabatekkral.github.io/deadAndStuckPixelFix/)**
+🔗 **[Hemen Dene](https://ironmid.github.io/deadAndStuckPixelFix/)**
 
 ## ✨ Özellikler
 
@@ -47,7 +47,7 @@
 
 ## 🚀 Kullanım
 
-1. [Canlı demo](https://ironbabatekkral.github.io/deadAndStuckPixelFix/) sayfasını açın
+1. [Canlı demo](https://ironmid.github.io/deadAndStuckPixelFix/) sayfasını açın
 2. Piksel onarıcıyı sıkışmış pikselin üzerine sürükleyin
 3. En az **10-20 dakika** çalışır durumda bırakın
 4. İhtiyaca göre modu ve boyutu ayarlayın
@@ -55,7 +55,7 @@
 ## 🛠️ Yerel Kullanım
 
 ```bash
-git clone https://github.com/ironbabatekkral/deadAndStuckPixelFix.git
+git clone https://github.com/ironmid/deadAndStuckPixelFix.git
 cd deadAndStuckPixelFix
 # index.html dosyasını tarayıcınızda açın
 ```
